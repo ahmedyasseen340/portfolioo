@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f19"/>
+      <stop offset="0.6" stop-color="#0f1629"/>
+      <stop offset="1" stop-color="#101c33"/>
+    </linearGradient>
+    <linearGradient id="acc3" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff4a57"/>
+      <stop offset="1" stop-color="#7c5cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="420" rx="26" fill="url(#bg3)"/>
+
+  <circle cx="140" cy="300" r="170" fill="#7c5cff" opacity="0.12"/>
+  <circle cx="640" cy="140" r="140" fill="#ff4a57" opacity="0.12"/>
+
+  <rect x="56" y="70" width="608" height="280" rx="22" fill="rgba(255,255,255,0.06)"/>
+  <rect x="86" y="108" width="370" height="18" rx="9" fill="rgba(255,255,255,0.18)"/>
+  <rect x="86" y="138" width="286" height="14" rx="7" fill="rgba(255,255,255,0.12)"/>
+  <rect x="86" y="162" width="322" height="14" rx="7" fill="rgba(255,255,255,0.12)"/>
+
+  <g opacity="0.95">
+    <rect x="86" y="210" width="170" height="110" rx="18" fill="rgba(0,0,0,0.18)" stroke="rgba(255,255,255,0.12)"/>
+    <rect x="276" y="210" width="170" height="110" rx="18" fill="rgba(0,0,0,0.18)" stroke="rgba(255,255,255,0.12)"/>
+    <rect x="466" y="210" width="168" height="110" rx="18" fill="rgba(0,0,0,0.18)" stroke="rgba(255,255,255,0.12)"/>
+  </g>
+
+  <rect x="110" y="236" width="122" height="18" rx="9" fill="url(#acc3)" opacity="0.75"/>
+  <rect x="300" y="236" width="122" height="18" rx="9" fill="url(#acc3)" opacity="0.55"/>
+  <rect x="490" y="236" width="120" height="18" rx="9" fill="url(#acc3)" opacity="0.35"/>
+
+  <text x="56" y="404" fill="rgba(255,255,255,0.62)" font-family="Inter, Arial, sans-serif" font-size="14">
+    Project thumbnail placeholder
+  </text>
+</svg>
